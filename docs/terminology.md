@@ -7,13 +7,17 @@ changed.
 
 ## What the five sources are
 
-| cobo source    | Upstream repository                       | Produces        |
-| -------------- | ----------------------------------------- | --------------- |
-| `gitignore`    | `github/gitignore`                        | `.gitignore`    |
-| `gitattributes`| `gitattributes/gitattributes`             | `.gitattributes`|
-| `editorconfig` | `vinibrsl/editorconfig-templates`         | `.editorconfig` |
-| `mise`         | `hasansezertasan/mise-cookbooks`          | `mise.toml`     |
-| `licenses`     | `spdx/license-list-data` (`text/`)        | `LICENSE`       |
+| cobo source     | Upstream repository                | Upstream item suffix | Typical target path |
+| --------------- | ---------------------------------- | -------------------- | ------------------- |
+| `gitignore`     | `github/gitignore`                 | `.gitignore`         | `.gitignore`        |
+| `gitattributes` | `gitattributes/gitattributes`      | `.gitattributes`     | `.gitattributes`    |
+| `editorconfig`  | `vinibrsl/editorconfig-templates`  | `.editorconfig`      | `.editorconfig`     |
+| `mise`          | `hasansezertasan/mise-cookbooks`   | `.mise.toml`         | `mise.toml`         |
+| `licenses`      | `spdx/license-list-data` (`text/`) | `.txt`               | `LICENSE`           |
+
+The suffix is `Source.extension` in `config/defaults.py`; discovery uses it to
+find items upstream. cobo writes to stdout or to the `--out` path the user
+gives, so the target path is only the usual choice, not something cobo fixes.
 
 Shared trait: each upstream repo is a **collection of independent, standalone,
 single-file items**. You pick one (or a few) and copy it into a repo root. The

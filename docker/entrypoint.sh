@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Entrypoint for the cobo Docker action: capture drift, sync, emit outputs.
 #
-# A Docker action is a single container and cannot itself open a pull request,
-# so this script runs check+sync and exposes `sync-failed` and `summary`
-# outputs; the consuming workflow composes the PR step (see docs). A sync
-# failure does not abort this script (a partial update still opens a PR) — it is
-# reported via the `sync-failed` output, which the caller should gate on.
+# This action does not open a pull request itself: the script runs check+sync
+# and exposes `sync-failed` and `summary` outputs, and the consuming workflow
+# composes the PR step (see docs). A sync failure does not abort this script
+# (a partial update still opens a PR) — it is reported via the `sync-failed`
+# output, which the caller should gate on.
 set -uo pipefail
 
 export COBO_CONFIG="${INPUT_CONFIG:-}"

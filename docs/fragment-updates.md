@@ -469,9 +469,8 @@ opened when there are no changes.
 ### Docker-based Action
 
 A Docker variant lives at `hasansezertasan/cobo/docker@v0.2.0`. It runs the same
-`check` + `sync` inside a container. Because a Docker action is a **single
-container**, it cannot itself open a pull request; it runs the sync and exposes
-outputs, leaving PR creation to your workflow:
+`check` + `sync` inside a container. It does not open a pull request itself; it
+runs the sync and exposes outputs, leaving PR creation to your workflow:
 
 ```yaml
 jobs:

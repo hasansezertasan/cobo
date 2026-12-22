@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.2](https://github.com/hasansezertasan/cobo/compare/v0.6.1...v0.6.2) (2026-12-22)
+
+
+### Documentation
+
+* record the maintainer interview rationale ([#254](https://github.com/hasansezertasan/cobo/issues/254)) ([7fb9218](https://github.com/hasansezertasan/cobo/commit/7fb92188796618de6768d11e810b18cee1ec18bb))
+* stop calling the Docker action's missing PR step a Docker limit ([#268](https://github.com/hasansezertasan/cobo/issues/268)) ([4cc3442](https://github.com/hasansezertasan/cobo/commit/4cc3442840b9bd93c98326cd60c0135b930c7332))
+
 ## [0.6.1](https://github.com/hasansezertasan/cobo/compare/v0.6.0...v0.6.1) (2026-12-10)
 
 
